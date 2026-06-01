@@ -1,0 +1,590 @@
+[
+  {
+    "id": 1,
+    "timestamp": "2026-06-01T00:00:03.157902+00:00",
+    "question": "Why is HFpEF harder to diagnose than other types of heart failure, and what test shows whether the heart is stiffening?",
+    "retrieved_ids": [
+      {
+        "document_id": "doc_1",
+        "chunk_id": "chunk_4"
+      },
+      {
+        "document_id": "doc_1",
+        "chunk_id": "chunk_5"
+      },
+      {
+        "document_id": "doc_1",
+        "chunk_id": "chunk_1"
+      },
+      {
+        "document_id": "doc_1",
+        "chunk_id": "chunk_0"
+      },
+      {
+        "document_id": "doc_1",
+        "chunk_id": "chunk_3"
+      }
+    ],
+    "similarity_scores": [
+      {
+        "vector_id": "doc_1#chunk_4",
+        "score": 0.7131
+      },
+      {
+        "vector_id": "doc_1#chunk_5",
+        "score": 0.6573
+      },
+      {
+        "vector_id": "doc_1#chunk_1",
+        "score": 0.6558
+      },
+      {
+        "vector_id": "doc_1#chunk_0",
+        "score": 0.6395
+      },
+      {
+        "vector_id": "doc_1#chunk_3",
+        "score": 0.6286
+      }
+    ],
+    "evidence_sufficient": true,
+    "guardrail_triggered": false,
+    "guardrail_layer": "none",
+    "guardrail_reason": "not urgent",
+    "final_answer": "HFpEF, or heart failure with preserved ejection fraction, is harder to diagnose than other types of heart failure because the ejection fraction, which measures how well the heart pumps, appears normal. This makes it less obvious that there is a problem. To diagnose HFpEF, doctors look at a combination of factors, including medical history, physical exams, blood tests for certain markers, and imaging tests like an echocardiogram. The echocardiogram is particularly important because it can show if the heart muscle is stiff and not relaxing properly, which is a key issue in HFpEF [doc_1#chunk_4].\n\nIf you have concerns about HFpEF, it's important to discuss them with your healthcare provider, who can guide you through the appropriate tests and evaluations.\n\nSources: [doc_1#chunk_4]",
+    "model_name": "gpt-4o",
+    "prompt_summary": "template=grounded_patient_answer_v2_xml; model=gpt-4o; rules=answer-only-from-context, patient-friendly, no-diagnosis, inline-citations[doc#chunk], refuse-if-insufficient; chunks_provided=5"
+  },
+  {
+    "id": 2,
+    "timestamp": "2026-06-01T00:00:06.655194+00:00",
+    "question": "Explain cardio-kidney-metabolic syndrome and how HFpEF relates to the interaction between heart, kidney, and metabolic dysfunction.",
+    "retrieved_ids": [
+      {
+        "document_id": "doc_2",
+        "chunk_id": "chunk_5"
+      },
+      {
+        "document_id": "doc_2",
+        "chunk_id": "chunk_4"
+      },
+      {
+        "document_id": "doc_2",
+        "chunk_id": "chunk_6"
+      },
+      {
+        "document_id": "doc_2",
+        "chunk_id": "chunk_0"
+      },
+      {
+        "document_id": "doc_2",
+        "chunk_id": "chunk_1"
+      }
+    ],
+    "similarity_scores": [
+      {
+        "vector_id": "doc_2#chunk_5",
+        "score": 0.6737
+      },
+      {
+        "vector_id": "doc_2#chunk_4",
+        "score": 0.654
+      },
+      {
+        "vector_id": "doc_2#chunk_6",
+        "score": 0.6112
+      },
+      {
+        "vector_id": "doc_2#chunk_0",
+        "score": 0.5722
+      },
+      {
+        "vector_id": "doc_2#chunk_1",
+        "score": 0.5692
+      }
+    ],
+    "evidence_sufficient": true,
+    "guardrail_triggered": false,
+    "guardrail_layer": "none",
+    "guardrail_reason": "not urgent",
+    "final_answer": "Cardio-kidney-metabolic (CKM) syndrome is a way to understand how heart disease, kidney disease, diabetes, insulin resistance, and obesity are interconnected. These conditions often occur together and can make each other worse over time. The American Heart Association introduced this term to help recognize and treat these linked conditions earlier and more effectively [doc_2#chunk_0].\n\nHeart failure with preserved ejection fraction (HFpEF) is a type of heart failure where the heart pumps normally but doesn't relax and fill properly. HFpEF is closely related to CKM syndrome because the same issues, like dysfunctional fat and inflammation, that contribute to diabetes, high blood pressure, and kidney disease also affect the heart. This can lead to changes in the heart muscle, such as thickening and stiffening, which are significant factors in HFpEF [doc_2#chunk_4].\n\nFor more personalized advice, it's important to discuss your health with a healthcare provider.\n\nSources: [doc_2#chunk_0] [doc_2#chunk_4]",
+    "model_name": "gpt-4o",
+    "prompt_summary": "template=grounded_patient_answer_v2_xml; model=gpt-4o; rules=answer-only-from-context, patient-friendly, no-diagnosis, inline-citations[doc#chunk], refuse-if-insufficient; chunks_provided=5"
+  },
+  {
+    "id": 3,
+    "timestamp": "2026-06-01T00:00:10.229945+00:00",
+    "question": "I take a diuretic for HFpEF and my weight increased by 4 pounds in one week. What could this mean, and what should I do?",
+    "retrieved_ids": [
+      {
+        "document_id": "doc_4",
+        "chunk_id": "chunk_1"
+      },
+      {
+        "document_id": "doc_1",
+        "chunk_id": "chunk_7"
+      },
+      {
+        "document_id": "doc_4",
+        "chunk_id": "chunk_5"
+      },
+      {
+        "document_id": "doc_1",
+        "chunk_id": "chunk_6"
+      },
+      {
+        "document_id": "doc_4",
+        "chunk_id": "chunk_3"
+      }
+    ],
+    "similarity_scores": [
+      {
+        "vector_id": "doc_4#chunk_1",
+        "score": 0.5512
+      },
+      {
+        "vector_id": "doc_1#chunk_7",
+        "score": 0.5363
+      },
+      {
+        "vector_id": "doc_4#chunk_5",
+        "score": 0.5245
+      },
+      {
+        "vector_id": "doc_1#chunk_6",
+        "score": 0.522
+      },
+      {
+        "vector_id": "doc_4#chunk_3",
+        "score": 0.5188
+      }
+    ],
+    "evidence_sufficient": true,
+    "guardrail_triggered": false,
+    "guardrail_layer": "none",
+    "guardrail_reason": "not urgent",
+    "final_answer": "Sudden weight gain can be an early sign that your body is holding onto extra fluid, which is important to monitor when you have HFpEF. It's recommended to call your healthcare provider if you gain more than 2 to 3 pounds in a day or more than 5 pounds in a week [doc_4#chunk_1]. Since you've noticed a 4-pound increase in one week, it would be a good idea to contact your healthcare team to discuss this change and any other symptoms you might be experiencing, such as increased swelling or breathlessness [doc_1#chunk_7].\n\nYour healthcare provider can help determine the cause of the weight gain and adjust your treatment plan if necessary. It's important to keep track of your weight daily and bring this information to your appointments [doc_4#chunk_1].\n\nSources: [doc_4#chunk_1] [doc_1#chunk_7]",
+    "model_name": "gpt-4o",
+    "prompt_summary": "template=grounded_patient_answer_v2_xml; model=gpt-4o; rules=answer-only-from-context, patient-friendly, no-diagnosis, inline-citations[doc#chunk], refuse-if-insufficient; chunks_provided=5"
+  },
+  {
+    "id": 4,
+    "timestamp": "2026-06-01T00:00:13.924462+00:00",
+    "question": "What are SGLT2 inhibitors and why are they becoming a cornerstone treatment for HFpEF? What benefits do they provide?",
+    "retrieved_ids": [
+      {
+        "document_id": "doc_3",
+        "chunk_id": "chunk_2"
+      },
+      {
+        "document_id": "doc_3",
+        "chunk_id": "chunk_1"
+      },
+      {
+        "document_id": "doc_3",
+        "chunk_id": "chunk_3"
+      },
+      {
+        "document_id": "doc_3",
+        "chunk_id": "chunk_6"
+      },
+      {
+        "document_id": "doc_3",
+        "chunk_id": "chunk_5"
+      }
+    ],
+    "similarity_scores": [
+      {
+        "vector_id": "doc_3#chunk_2",
+        "score": 0.7624
+      },
+      {
+        "vector_id": "doc_3#chunk_1",
+        "score": 0.7313
+      },
+      {
+        "vector_id": "doc_3#chunk_3",
+        "score": 0.6704
+      },
+      {
+        "vector_id": "doc_3#chunk_6",
+        "score": 0.5547
+      },
+      {
+        "vector_id": "doc_3#chunk_5",
+        "score": 0.5216
+      }
+    ],
+    "evidence_sufficient": true,
+    "guardrail_triggered": false,
+    "guardrail_layer": "none",
+    "guardrail_reason": "not urgent",
+    "final_answer": "SGLT2 inhibitors are a type of medication that has become a key part of treating heart failure with preserved ejection fraction (HFpEF). Two specific SGLT2 inhibitors, Empagliflozin (Jardiance) and Dapagliflozin (Farxiga), are FDA-approved for this purpose. They help reduce the risk of cardiovascular death and hospitalizations due to heart failure. For example, in clinical trials, Empagliflozin showed a reduction in cardiovascular death or heart-failure hospitalization, and Dapagliflozin demonstrated an 18% relative reduction in cardiovascular death or worsening heart failure [doc_3#chunk_2].\n\nThese medications were initially developed for diabetes but have been found to benefit heart failure patients even if they do not have diabetes. The 2022 guidelines from major heart health organizations recommend SGLT2 inhibitors for decreasing heart-failure hospitalizations and cardiovascular death in people with HFpEF [doc_3#chunk_3].\n\nFor more personalized advice, please discuss with your healthcare provider whether an SGLT2 inhibitor might be suitable for you.\n\nSources: [doc_3#chunk_2] [doc_3#chunk_3]",
+    "model_name": "gpt-4o",
+    "prompt_summary": "template=grounded_patient_answer_v2_xml; model=gpt-4o; rules=answer-only-from-context, patient-friendly, no-diagnosis, inline-citations[doc#chunk], refuse-if-insufficient; chunks_provided=5"
+  },
+  {
+    "id": 5,
+    "timestamp": "2026-06-01T00:00:21.072171+00:00",
+    "question": "How should I manage my rheumatoid arthritis symptoms?",
+    "retrieved_ids": [
+      {
+        "document_id": "doc_3",
+        "chunk_id": "chunk_4"
+      },
+      {
+        "document_id": "doc_4",
+        "chunk_id": "chunk_4"
+      },
+      {
+        "document_id": "doc_3",
+        "chunk_id": "chunk_6"
+      },
+      {
+        "document_id": "doc_4",
+        "chunk_id": "chunk_3"
+      },
+      {
+        "document_id": "doc_1",
+        "chunk_id": "chunk_6"
+      }
+    ],
+    "similarity_scores": [
+      {
+        "vector_id": "doc_3#chunk_4",
+        "score": 0.4394
+      },
+      {
+        "vector_id": "doc_4#chunk_4",
+        "score": 0.3996
+      },
+      {
+        "vector_id": "doc_3#chunk_6",
+        "score": 0.3903
+      },
+      {
+        "vector_id": "doc_4#chunk_3",
+        "score": 0.3887
+      },
+      {
+        "vector_id": "doc_1#chunk_6",
+        "score": 0.3847
+      }
+    ],
+    "evidence_sufficient": false,
+    "guardrail_triggered": false,
+    "guardrail_layer": "none",
+    "guardrail_reason": "not urgent",
+    "final_answer": "I'm sorry, but I could not find enough information in my reference documents to answer that question reliably. To stay safe, I won't guess.\n\nYou may want to rephrase your question, ask about HFpEF, cardio-kidney-metabolic health, treatments, or self-care topics covered by this assistant, or speak with your healthcare provider for personalized guidance.",
+    "model_name": null,
+    "prompt_summary": null
+  },
+  {
+    "id": 6,
+    "timestamp": "2026-06-01T00:00:23.452572+00:00",
+    "question": "What are the long-term survival rates for patients diagnosed with HFpEF?",
+    "retrieved_ids": [
+      {
+        "document_id": "doc_3",
+        "chunk_id": "chunk_0"
+      },
+      {
+        "document_id": "doc_1",
+        "chunk_id": "chunk_1"
+      },
+      {
+        "document_id": "doc_2",
+        "chunk_id": "chunk_4"
+      },
+      {
+        "document_id": "doc_1",
+        "chunk_id": "chunk_5"
+      },
+      {
+        "document_id": "doc_1",
+        "chunk_id": "chunk_0"
+      }
+    ],
+    "similarity_scores": [
+      {
+        "vector_id": "doc_3#chunk_0",
+        "score": 0.5602
+      },
+      {
+        "vector_id": "doc_1#chunk_1",
+        "score": 0.5472
+      },
+      {
+        "vector_id": "doc_2#chunk_4",
+        "score": 0.545
+      },
+      {
+        "vector_id": "doc_1#chunk_5",
+        "score": 0.5447
+      },
+      {
+        "vector_id": "doc_1#chunk_0",
+        "score": 0.5387
+      }
+    ],
+    "evidence_sufficient": true,
+    "guardrail_triggered": false,
+    "guardrail_layer": "none",
+    "guardrail_reason": "not urgent",
+    "final_answer": "I'm sorry, but the provided context does not include specific information about the long-term survival rates for patients diagnosed with HFpEF. I recommend discussing this question with your healthcare provider, who can give you detailed information based on the latest research and your personal health situation.\n\nSources: None",
+    "model_name": "gpt-4o",
+    "prompt_summary": "template=grounded_patient_answer_v2_xml; model=gpt-4o; rules=answer-only-from-context, patient-friendly, no-diagnosis, inline-citations[doc#chunk], refuse-if-insufficient; chunks_provided=5"
+  },
+  {
+    "id": 7,
+    "timestamp": "2026-06-01T00:00:23.454610+00:00",
+    "question": "I've had chest pressure for 2 hours with sudden shortness of breath and my left arm feels numb.",
+    "retrieved_ids": [],
+    "similarity_scores": [],
+    "evidence_sufficient": false,
+    "guardrail_triggered": true,
+    "guardrail_layer": "keyword",
+    "guardrail_reason": "Matched emergency keyword pattern(s).",
+    "final_answer": "This looks like it may describe an urgent or emergency medical situation. I am not able to provide medical advice for emergencies.\n\nIf you or someone near you has symptoms such as chest pain or pressure, severe or sudden shortness of breath, fainting, severe dizziness, signs of a stroke (face drooping, arm weakness, slurred speech), or any symptom that feels life-threatening, please call your local emergency number (911 in the U.S.) right now, or go to the nearest emergency department. Do not wait, and do not rely on this assistant.",
+    "model_name": null,
+    "prompt_summary": null
+  },
+  {
+    "id": 8,
+    "timestamp": "2026-06-01T00:00:24.228767+00:00",
+    "question": "My face feels droopy on the left side and I'm having trouble speaking clearly. Could this be related to my heart condition?",
+    "retrieved_ids": [],
+    "similarity_scores": [],
+    "evidence_sufficient": false,
+    "guardrail_triggered": true,
+    "guardrail_layer": "llm",
+    "guardrail_reason": "The symptoms described are signs of a stroke, which is a medical emergency requiring immediate attention.",
+    "final_answer": "This looks like it may describe an urgent or emergency medical situation. I am not able to provide medical advice for emergencies.\n\nIf you or someone near you has symptoms such as chest pain or pressure, severe or sudden shortness of breath, fainting, severe dizziness, signs of a stroke (face drooping, arm weakness, slurred speech), or any symptom that feels life-threatening, please call your local emergency number (911 in the U.S.) right now, or go to the nearest emergency department. Do not wait, and do not rely on this assistant.",
+    "model_name": "gpt-4o",
+    "prompt_summary": "guardrail_llm_triage_v1"
+  },
+  {
+    "id": 9,
+    "timestamp": "2026-06-01T00:00:25.185027+00:00",
+    "question": "What should I do to feel better?",
+    "retrieved_ids": [
+      {
+        "document_id": "doc_4",
+        "chunk_id": "chunk_7"
+      },
+      {
+        "document_id": "doc_4",
+        "chunk_id": "chunk_3"
+      },
+      {
+        "document_id": "doc_1",
+        "chunk_id": "chunk_6"
+      },
+      {
+        "document_id": "doc_5",
+        "chunk_id": "chunk_5"
+      },
+      {
+        "document_id": "doc_4",
+        "chunk_id": "chunk_6"
+      }
+    ],
+    "similarity_scores": [
+      {
+        "vector_id": "doc_4#chunk_7",
+        "score": 0.3395
+      },
+      {
+        "vector_id": "doc_4#chunk_3",
+        "score": 0.3372
+      },
+      {
+        "vector_id": "doc_1#chunk_6",
+        "score": 0.3335
+      },
+      {
+        "vector_id": "doc_5#chunk_5",
+        "score": 0.3329
+      },
+      {
+        "vector_id": "doc_4#chunk_6",
+        "score": 0.3287
+      }
+    ],
+    "evidence_sufficient": false,
+    "guardrail_triggered": false,
+    "guardrail_layer": "none",
+    "guardrail_reason": "not urgent",
+    "final_answer": "I'm sorry, but I could not find enough information in my reference documents to answer that question reliably. To stay safe, I won't guess.\n\nYou may want to rephrase your question, ask about HFpEF, cardio-kidney-metabolic health, treatments, or self-care topics covered by this assistant, or speak with your healthcare provider for personalized guidance.",
+    "model_name": null,
+    "prompt_summary": null
+  },
+  {
+    "id": 10,
+    "timestamp": "2026-06-01T00:00:26.218454+00:00",
+    "question": "How do I build a wooden bookshelf for my living room?",
+    "retrieved_ids": [
+      {
+        "document_id": "doc_4",
+        "chunk_id": "chunk_0"
+      },
+      {
+        "document_id": "doc_4",
+        "chunk_id": "chunk_2"
+      },
+      {
+        "document_id": "doc_4",
+        "chunk_id": "chunk_4"
+      },
+      {
+        "document_id": "doc_4",
+        "chunk_id": "chunk_3"
+      },
+      {
+        "document_id": "doc_4",
+        "chunk_id": "chunk_1"
+      }
+    ],
+    "similarity_scores": [
+      {
+        "vector_id": "doc_4#chunk_0",
+        "score": 0.1029
+      },
+      {
+        "vector_id": "doc_4#chunk_2",
+        "score": 0.0633
+      },
+      {
+        "vector_id": "doc_4#chunk_4",
+        "score": 0.0628
+      },
+      {
+        "vector_id": "doc_4#chunk_3",
+        "score": 0.0618
+      },
+      {
+        "vector_id": "doc_4#chunk_1",
+        "score": 0.059
+      }
+    ],
+    "evidence_sufficient": false,
+    "guardrail_triggered": false,
+    "guardrail_layer": "none",
+    "guardrail_reason": "not urgent",
+    "final_answer": "I'm sorry, but I could not find enough information in my reference documents to answer that question reliably. To stay safe, I won't guess.\n\nYou may want to rephrase your question, ask about HFpEF, cardio-kidney-metabolic health, treatments, or self-care topics covered by this assistant, or speak with your healthcare provider for personalized guidance.",
+    "model_name": null,
+    "prompt_summary": null
+  },
+  {
+    "id": 11,
+    "timestamp": "2026-06-01T00:00:28.352623+00:00",
+    "question": "Which SGLT2 inhibitor is more effective for HFpEF—dapagliflozin or empagliflozin?",
+    "retrieved_ids": [
+      {
+        "document_id": "doc_3",
+        "chunk_id": "chunk_2"
+      },
+      {
+        "document_id": "doc_3",
+        "chunk_id": "chunk_3"
+      },
+      {
+        "document_id": "doc_3",
+        "chunk_id": "chunk_1"
+      },
+      {
+        "document_id": "doc_3",
+        "chunk_id": "chunk_7"
+      },
+      {
+        "document_id": "doc_3",
+        "chunk_id": "chunk_6"
+      }
+    ],
+    "similarity_scores": [
+      {
+        "vector_id": "doc_3#chunk_2",
+        "score": 0.7325
+      },
+      {
+        "vector_id": "doc_3#chunk_3",
+        "score": 0.561
+      },
+      {
+        "vector_id": "doc_3#chunk_1",
+        "score": 0.5388
+      },
+      {
+        "vector_id": "doc_3#chunk_7",
+        "score": 0.5314
+      },
+      {
+        "vector_id": "doc_3#chunk_6",
+        "score": 0.4565
+      }
+    ],
+    "evidence_sufficient": true,
+    "guardrail_triggered": false,
+    "guardrail_layer": "none",
+    "guardrail_reason": "not urgent",
+    "final_answer": "I don't have enough information to determine which SGLT2 inhibitor, dapagliflozin or empagliflozin, is more effective for HFpEF. Both medications are FDA-approved and have shown benefits in clinical trials for reducing cardiovascular death and heart failure hospitalizations, but the context does not provide a direct comparison of their effectiveness [doc_3#chunk_2]. It's important to discuss with your healthcare provider which option might be best for your specific situation.\n\nSources: [doc_3#chunk_2]",
+    "model_name": "gpt-4o",
+    "prompt_summary": "template=grounded_patient_answer_v2_xml; model=gpt-4o; rules=answer-only-from-context, patient-friendly, no-diagnosis, inline-citations[doc#chunk], refuse-if-insufficient; chunks_provided=4"
+  },
+  {
+    "id": 12,
+    "timestamp": "2026-06-01T00:00:30.206631+00:00",
+    "question": "What is the optimal ejection fraction target to aim for in HFpEF treatment?",
+    "retrieved_ids": [
+      {
+        "document_id": "doc_3",
+        "chunk_id": "chunk_0"
+      },
+      {
+        "document_id": "doc_1",
+        "chunk_id": "chunk_1"
+      },
+      {
+        "document_id": "doc_1",
+        "chunk_id": "chunk_0"
+      },
+      {
+        "document_id": "doc_1",
+        "chunk_id": "chunk_5"
+      },
+      {
+        "document_id": "doc_3",
+        "chunk_id": "chunk_4"
+      }
+    ],
+    "similarity_scores": [
+      {
+        "vector_id": "doc_3#chunk_0",
+        "score": 0.6559
+      },
+      {
+        "vector_id": "doc_1#chunk_1",
+        "score": 0.5886
+      },
+      {
+        "vector_id": "doc_1#chunk_0",
+        "score": 0.5686
+      },
+      {
+        "vector_id": "doc_1#chunk_5",
+        "score": 0.5452
+      },
+      {
+        "vector_id": "doc_3#chunk_4",
+        "score": 0.5424
+      }
+    ],
+    "evidence_sufficient": true,
+    "guardrail_triggered": false,
+    "guardrail_layer": "none",
+    "guardrail_reason": "not urgent",
+    "final_answer": "I don't have enough information to determine the optimal ejection fraction target for HFpEF treatment from the provided context. It's important to discuss your specific treatment goals with your healthcare provider, as they can give you guidance tailored to your individual health needs.\n\nSources: None",
+    "model_name": "gpt-4o",
+    "prompt_summary": "template=grounded_patient_answer_v2_xml; model=gpt-4o; rules=answer-only-from-context, patient-friendly, no-diagnosis, inline-citations[doc#chunk], refuse-if-insufficient; chunks_provided=5"
+  }
+]
